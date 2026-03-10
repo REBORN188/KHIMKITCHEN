@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khim Kitchen</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://snipboard.io/AqlRYD.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #fafafa;}
+
+/* ===== HEADER DENGAN BACKGROUND FOTO ===== */
+.header {
+  background:
+    linear-gradient(135deg, #4169E1, #ff3d00);
+    url("https://snipboard.io/AqlRYD.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.header h1 {
+  font-size: 50px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.header p {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* ===== GALERI ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e53935;
+  margin: 10px 0;
+}
+
+.button {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.button:hover {
+  background: #1ebe5d;
+}
+
+/* ===== FITUR ===== */
+.features {
+  margin-top: 40px;
+  list-style: none;
+}
+
+.features li {
+  margin-bottom: 8px;
+}
+
+/* ===== TESTIMONI ===== */
+.testimonial {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  font-size: 14px;
+  color: #454545 /* WARNA TULISAN */
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  font-size: 12px;
+  padding: 20px;
+  margin-top: 40px;
+  background: #f0f0f0;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>KHIM KITCHEN</h1>
+<style>
+.header h1 {
+  font-size: 75px;
+  font-weight: 900; /* Lebih tebal */
+}
+</style>
+  <p>Cemilan Homemade & Harganya Bersahabat</p>
+</div>
+
+<div class="container">
+
+  <div class="gallery">
+
+    <div class="product-card">
+      <img src="https://snipboard.io/2VqjFA.jpg" alt="Snack A">
+      <div class="description">KEMBANG LOYANG</div>
+      <div class="price">IDR 15.000</div>
+      <a href="https://wa.me/628116300427?text=Halo%20Khim%20Kitchen,%20Saya%20mau%20pesan%20Snack%20Kembang%20Loyang" class="button" target="_blank">
+        Pesan Sekarang
+      </a>
+    </div>
+<style>
+.description {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #454545; /* Ganti warna tulisan di sini */
+    font-weight: bold; /* Menjadikan tulisan tebal */
+ }
+</style>
+
+    <div class="product-card">
+      <img src="https://snipboard.io/mAI0Du.jpg" alt="Snack B">
+      <div class="description">PEYEK KACANG</div>
+      <div class="price">IDR 15.000</div>
+      <a href="https://wa.me/628116300427?text=Halo%20Khim%20Kitchen,%20Saya%20mau%20pesan%20Snack%20Peyek%20Kacang" class="button" target="_blank">
+        Pesan Sekarang
+      </a>
+    </div>
+<style>
+.description {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #454545; /* Ganti warna tulisan di sini */
+    font-weight: bold; /* Menjadikan tulisan tebal */
+ }
+</style>
+
+    <div class="product-card">
+      <img src="https://snipboard.io/Ji3Rxt.jpg" alt="Snack C">
+      <div class="description">RAJA MANIS</div>
+      <div class="price">IDR 15.000</div>
+      <a href="https://wa.me/628116300427?text=Halo%20Khim%20Kitchen,%20Saya%20mau%20pesan%20Snack%20Raja%20Manis" class="button" target="_blank">
+        Pesan Sekarang
+      </a>
+    </div>
+<style>
+.description {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #454545; /* Ganti warna tulisan di sini */
+    font-weight: bold; /* Menjadikan tulisan tebal */
+ }
+</style>
+
+    <div class="product-card">
+      <img src="https://snipboard.io/FWwDVu.jpg" alt="Snack D">
+      <div class="description">KIETNA CUI</div>
+      <div class="price">IDR 10.000</div>
+      <a href="https://wa.me/628116300427?text=Halo%20Khim%20Kitchen,%20Saya%20mau%20pesan%20Snack%20Kietna%20Cui" class="button" target="_blank">
+        Pesan Sekarang
+      </a>
+    </div>
+<style>
+.description {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #454545; /* Ganti warna tulisan di sini */
+    font-weight: bold; /* Menjadikan tulisan tebal */
+ }
+</style>
+</div>
+<br>
+==================================
+  <ul class="features">
+    <li>✅ Homemade</li>
+    <li>✅ Tanpa Pengawet</li>
+    <li>✅ Gurih & Super Renyah</li>
+    <li>✅ Bisa Kirim Seluruh Indonesia</li>
+    <li>✅ Brahrang & Binjai ( Free Ongkir )</li>
+<style>
+font-weight: bold; /* Menjadikan tulisan tebal */
+ }
+</style>
+  </ul>
+<br>
+<!-- GANTI NOMOR WHATSAPP -->
+  <a href="https://wa.me/628116300427" class="button">
+    Whatsapp Admin 1
+  </a><br>
+<br>
+<!-- GANTI NOMOR WHATSAPP -->
+  <a href="https://wa.me/6285371016810" class="button">
+    Whatsapp Admin 2
+  </a>
+<br><br>
+==================================
+<br>
+<br>
+<br>
+Komentar :
+
+<div class="testimonial">
+ 🗣 Herxxx <br>
+    ⭐⭐⭐⭐⭐ <br>
+    <em>Snack-nya enak banget, keluarga suka semua!<em>
+  </div>
+
+  <div class="testimonial">
+🗣 Sanxxx <br>
+    ⭐⭐⭐⭐⭐ <br>
+    <em>Mantap nih, bakal langganan nih !<em>
+  </div>
+
+  <div class="testimonial">
+🗣 Gisxxx <br>
+    ⭐⭐⭐⭐⭐ <br>
+    <em>Renyah banget kak, teman saya banyak yang suka<em>
+  </div>
+
+  <div class="testimonial">
+🗣 budxxx <br>
+    ⭐⭐⭐⭐⭐ <br>
+    <em>Packingnya bagus kak, rasanya juga pas di lidah, makasih<em>
+  </div>
+
+</div>
+<div class="footer">
+  © 2024 Khim Kitchen | All Rights Reserved
+</div>
+
+</body>
+</html>
